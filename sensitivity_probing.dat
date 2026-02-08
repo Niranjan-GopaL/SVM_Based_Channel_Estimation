@@ -1,0 +1,109 @@
+❯ python3 assignment.py
+
+================================================================================
+GENERATING SENSITIVITY PLOT 1: User Scaling Impact
+================================================================================
+
+Processing K = 2 users...
+  K=2, SNR=-15 dB → NMSE=-0.00 dB
+  K=2, SNR=-10 dB → NMSE=-2.16 dB
+  K=2, SNR=-5 dB → NMSE=-4.77 dB
+  K=2, SNR=0 dB → NMSE=-6.62 dB
+  K=2, SNR=5 dB → NMSE=-7.59 dB
+  K=2, SNR=10 dB → NMSE=-7.83 dB
+  K=2, SNR=15 dB → NMSE=-7.84 dB
+  K=2, SNR=20 dB → NMSE=-7.79 dB
+  K=2, SNR=25 dB → NMSE=-7.55 dB
+  K=2, SNR=30 dB → NMSE=-7.79 dB
+
+Processing K = 4 users...
+  K=4, SNR=-15 dB → NMSE=0.05 dB
+  K=4, SNR=-10 dB → NMSE=-2.37 dB
+  K=4, SNR=-5 dB → NMSE=-4.66 dB
+  K=4, SNR=0 dB → NMSE=-6.91 dB
+  K=4, SNR=5 dB → NMSE=-7.76 dB
+  K=4, SNR=10 dB → NMSE=-8.66 dB
+  K=4, SNR=15 dB → NMSE=-8.62 dB
+  K=4, SNR=20 dB → NMSE=-8.73 dB
+  K=4, SNR=25 dB → NMSE=-8.86 dB
+  K=4, SNR=30 dB → NMSE=-8.88 dB
+
+Processing K = 8 users...
+  K=8, SNR=-15 dB → NMSE=-0.09 dB
+  K=8, SNR=-10 dB → NMSE=-1.84 dB
+  K=8, SNR=-5 dB → NMSE=-3.85 dB
+  K=8, SNR=0 dB → NMSE=-5.47 dB
+  K=8, SNR=5 dB → NMSE=-6.38 dB
+  K=8, SNR=10 dB → NMSE=-6.67 dB
+  K=8, SNR=15 dB → NMSE=-6.73 dB
+  K=8, SNR=20 dB → NMSE=-6.83 dB
+  K=8, SNR=25 dB → NMSE=-6.75 dB
+  K=8, SNR=30 dB → NMSE=-6.88 dB
+
+Processing K = 16 users...
+  K=16, SNR=-15 dB → NMSE=0.19 dB
+  K=16, SNR=-10 dB → NMSE=-1.51 dB
+  K=16, SNR=-5 dB → NMSE=-3.00 dB
+  K=16, SNR=0 dB → NMSE=-3.76 dB
+  K=16, SNR=5 dB → NMSE=-4.22 dB
+  K=16, SNR=10 dB → NMSE=-4.31 dB
+  K=16, SNR=15 dB → NMSE=-4.31 dB
+  K=16, SNR=20 dB → NMSE=-4.37 dB
+  K=16, SNR=25 dB → NMSE=-4.38 dB
+  K=16, SNR=30 dB → NMSE=-4.39 dB
+
+================================================================================
+GENERATING SENSITIVITY PLOT 2: SNR Regime Transitions
+================================================================================
+  SNR=-15 dB → NMSE=-0.16 dB
+  SNR=-13 dB → NMSE=-0.87 dB
+  SNR=-11 dB → NMSE=-1.89 dB
+  SNR=-9 dB → NMSE=-2.77 dB
+  SNR=-7 dB → NMSE=-3.82 dB
+  SNR=-5 dB → NMSE=-4.88 dB
+  SNR=-3 dB → NMSE=-5.91 dB
+  SNR=-1 dB → NMSE=-6.39 dB
+  SNR=1 dB → NMSE=-7.15 dB
+  SNR=3 dB → NMSE=-7.68 dB
+  SNR=5 dB → NMSE=-7.90 dB
+  SNR=7 dB → NMSE=-8.38 dB
+  SNR=9 dB → NMSE=-8.37 dB
+  SNR=11 dB → NMSE=-8.45 dB
+  SNR=13 dB → NMSE=-8.70 dB
+  SNR=15 dB → NMSE=-8.88 dB
+  SNR=17 dB → NMSE=-8.83 dB
+  SNR=19 dB → NMSE=-8.89 dB
+  SNR=21 dB → NMSE=-9.03 dB
+  SNR=23 dB → NMSE=-8.87 dB
+  SNR=25 dB → NMSE=-8.89 dB
+  SNR=27 dB → NMSE=-8.79 dB
+  SNR=29 dB → NMSE=-8.98 dB
+
+================================================================================
+GENERATING SENSITIVITY PLOT 3: Joint CE-DD Data Length Impact
+================================================================================
+
+Processing T_d = 20...
+  T_d=20 → NMSE=-10.60 dB
+
+Processing T_d = 50...
+  T_d=50 → NMSE=-11.16 dB
+
+Processing T_d = 100...
+  T_d=100 → NMSE=-11.43 dB
+
+Processing T_d = 150...
+  T_d=150 → NMSE=-11.52 dB
+
+Processing T_d = 200...
+  T_d=200 → NMSE=-11.73 dB
+
+Processing T_d = 300...
+  T_d=300 → NMSE=-11.79 dB
+
+Processing T_d = 400...
+  T_d=400 → NMSE=-11.52 dB
+
+================================================================================
+All sensitivity analysis plots generated successfully!
+================================================================================

@@ -1,0 +1,180 @@
+❯ python3 assignment.py
+
+================================================================================
+               SVM-BASED ONE-BIT MASSIVE MIMO SIMULATION FRAMEWORK
+                    Comprehensive Implementation of Research Questions
+================================================================================
+
+================================================================================
+STARTING COMPREHENSIVE SIMULATION SUITE
+================================================================================
+
+[QUESTION 1] Baseline Performance with White Noise
+
+================================================================================
+EXECUTING: Question 1 - Figure 3 Simulation
+System: N=32, K=4
+Pilots: T_t=20, Data: T_d=100
+================================================================================
+SNR = -15 dB | SVM:   0.04 dB | Joint:  -0.45 dB
+SNR = -10 dB | SVM:  -2.34 dB | Joint:  -4.63 dB
+SNR =  -5 dB | SVM:  -4.67 dB | Joint:  -8.43 dB
+SNR =   0 dB | SVM:  -6.77 dB | Joint: -10.47 dB
+SNR =   5 dB | SVM:  -7.95 dB | Joint: -11.15 dB
+SNR =  10 dB | SVM:  -8.60 dB | Joint: -11.56 dB
+SNR =  15 dB | SVM:  -8.68 dB | Joint: -11.33 dB
+SNR =  20 dB | SVM:  -8.96 dB | Joint: -11.62 dB
+SNR =  25 dB | SVM:  -8.86 dB | Joint: -11.39 dB
+SNR =  30 dB | SVM:  -8.86 dB | Joint: -11.49 dB
+
+================================================================================
+EXECUTING: Figure 4 Simulation (Noise Mode: white)
+Pilot Lengths: [20, 40, 100]
+================================================================================
+
+--- Processing Pilot Length: 20 ---
+  SNR = -15 dB → NMSE =   0.02 dB
+  SNR = -10 dB → NMSE =  -2.31 dB
+  SNR =  -5 dB → NMSE =  -4.90 dB
+  SNR =   0 dB → NMSE =  -6.94 dB
+  SNR =   5 dB → NMSE =  -8.04 dB
+  SNR =  10 dB → NMSE =  -8.46 dB
+  SNR =  15 dB → NMSE =  -8.68 dB
+  SNR =  20 dB → NMSE =  -8.88 dB
+  SNR =  25 dB → NMSE =  -8.95 dB
+  SNR =  30 dB → NMSE =  -8.98 dB
+
+--- Processing Pilot Length: 40 ---
+  SNR = -15 dB → NMSE =  -1.44 dB
+  SNR = -10 dB → NMSE =  -4.19 dB
+  SNR =  -5 dB → NMSE =  -6.82 dB
+  SNR =   0 dB → NMSE =  -8.53 dB
+  SNR =   5 dB → NMSE =  -9.36 dB
+  SNR =  10 dB → NMSE =  -9.56 dB
+  SNR =  15 dB → NMSE =  -9.88 dB
+  SNR =  20 dB → NMSE =  -9.89 dB
+  SNR =  25 dB → NMSE =  -9.61 dB
+  SNR =  30 dB → NMSE =  -9.60 dB
+
+--- Processing Pilot Length: 100 ---
+  SNR = -15 dB → NMSE =  -3.71 dB
+  SNR = -10 dB → NMSE =  -6.82 dB
+  SNR =  -5 dB → NMSE =  -9.00 dB
+  SNR =   0 dB → NMSE = -10.18 dB
+  SNR =   5 dB → NMSE = -10.39 dB
+  SNR =  10 dB → NMSE = -10.53 dB
+  SNR =  15 dB → NMSE = -10.35 dB
+  SNR =  20 dB → NMSE = -10.34 dB
+  SNR =  25 dB → NMSE = -10.42 dB
+  SNR =  30 dB → NMSE = -10.18 dB
+
+================================================================================
+EXECUTING: Figure 6 Simulation (Noise Mode: white)
+Channel Model: Spatially Correlated (Laplacian PAS, 10° spread)
+================================================================================
+SNR = -15 dB → NMSE =  -1.55 dB
+SNR = -10 dB → NMSE =  -4.15 dB
+SNR =  -5 dB → NMSE =  -7.48 dB
+SNR =   0 dB → NMSE = -10.02 dB
+SNR =   5 dB → NMSE = -11.37 dB
+SNR =  10 dB → NMSE = -11.94 dB
+SNR =  15 dB → NMSE = -12.82 dB
+SNR =  20 dB → NMSE = -11.79 dB
+SNR =  25 dB → NMSE = -11.99 dB
+SNR =  30 dB → NMSE = -12.19 dB
+
+[QUESTION 2] OFDM System with Frequency-Selective Fading
+
+================================================================================
+EXECUTING: Question 2 - OFDM Channel Estimation
+Subcarriers: 256, Taps: 8
+System: N=16, K=2
+================================================================================
+SNR = -15 dB → NMSE =  -0.99 dB
+SNR = -10 dB → NMSE =  -3.96 dB
+SNR =  -5 dB → NMSE =  -7.31 dB
+SNR =   0 dB → NMSE = -10.29 dB
+SNR =   5 dB → NMSE = -12.50 dB
+SNR =  10 dB → NMSE = -14.02 dB
+SNR =  15 dB → NMSE = -15.18 dB
+SNR =  20 dB → NMSE = -15.76 dB
+SNR =  25 dB → NMSE = -15.90 dB
+SNR =  30 dB → NMSE = -16.14 dB
+
+[QUESTION 3] Impact of Spatially Correlated Noise
+
+================================================================================
+EXECUTING: Question 1 - Figure 3 Simulation
+System: N=32, K=4
+Pilots: T_t=20, Data: T_d=100
+================================================================================
+SNR = -15 dB | SVM:  -0.15 dB | Joint:  -0.68 dB
+SNR = -10 dB | SVM:  -2.26 dB | Joint:  -4.42 dB
+SNR =  -5 dB | SVM:  -4.76 dB | Joint:  -8.56 dB
+SNR =   0 dB | SVM:  -6.71 dB | Joint: -10.44 dB
+SNR =   5 dB | SVM:  -7.93 dB | Joint: -11.04 dB
+SNR =  10 dB | SVM:  -8.59 dB | Joint: -11.32 dB
+SNR =  15 dB | SVM:  -8.71 dB | Joint: -11.38 dB
+SNR =  20 dB | SVM:  -8.82 dB | Joint: -11.46 dB
+SNR =  25 dB | SVM:  -8.73 dB | Joint: -11.41 dB
+SNR =  30 dB | SVM:  -8.91 dB | Joint: -11.43 dB
+
+================================================================================
+EXECUTING: Figure 4 Simulation (Noise Mode: correlated)
+Pilot Lengths: [20, 40, 100]
+================================================================================
+
+--- Processing Pilot Length: 20 ---
+  SNR = -15 dB → NMSE =  -0.12 dB
+  SNR = -10 dB → NMSE =  -2.42 dB
+  SNR =  -5 dB → NMSE =  -4.83 dB
+  SNR =   0 dB → NMSE =  -6.81 dB
+  SNR =   5 dB → NMSE =  -8.01 dB
+  SNR =  10 dB → NMSE =  -8.56 dB
+  SNR =  15 dB → NMSE =  -8.67 dB
+  SNR =  20 dB → NMSE =  -8.96 dB
+  SNR =  25 dB → NMSE =  -8.80 dB
+  SNR =  30 dB → NMSE =  -8.88 dB
+
+--- Processing Pilot Length: 40 ---
+  SNR = -15 dB → NMSE =  -1.40 dB
+  SNR = -10 dB → NMSE =  -3.99 dB
+  SNR =  -5 dB → NMSE =  -6.64 dB
+  SNR =   0 dB → NMSE =  -8.53 dB
+  SNR =   5 dB → NMSE =  -9.37 dB
+  SNR =  10 dB → NMSE =  -9.69 dB
+  SNR =  15 dB → NMSE =  -9.71 dB
+  SNR =  20 dB → NMSE =  -9.67 dB
+  SNR =  25 dB → NMSE =  -9.83 dB
+  SNR =  30 dB → NMSE =  -9.79 dB
+
+--- Processing Pilot Length: 100 ---
+  SNR = -15 dB → NMSE =  -3.84 dB
+  SNR = -10 dB → NMSE =  -6.57 dB
+  SNR =  -5 dB → NMSE =  -9.04 dB
+  SNR =   0 dB → NMSE = -10.18 dB
+  SNR =   5 dB → NMSE = -10.43 dB
+  SNR =  10 dB → NMSE = -10.73 dB
+  SNR =  15 dB → NMSE = -10.51 dB
+  SNR =  20 dB → NMSE = -10.35 dB
+  SNR =  25 dB → NMSE = -10.33 dB
+  SNR =  30 dB → NMSE = -10.19 dB
+
+================================================================================
+EXECUTING: Figure 6 Simulation (Noise Mode: correlated)
+Channel Model: Spatially Correlated (Laplacian PAS, 10° spread)
+================================================================================
+SNR = -15 dB → NMSE =  -1.35 dB
+SNR = -10 dB → NMSE =  -3.67 dB
+SNR =  -5 dB → NMSE =  -7.68 dB
+SNR =   0 dB → NMSE = -10.09 dB
+SNR =   5 dB → NMSE = -11.37 dB
+SNR =  10 dB → NMSE = -11.92 dB
+SNR =  15 dB → NMSE = -11.89 dB
+SNR =  20 dB → NMSE = -11.91 dB
+SNR =  25 dB → NMSE = -11.75 dB
+SNR =  30 dB → NMSE = -11.77 dB
+
+================================================================================
+                         SIMULATION SUITE COMPLETED
+================================================================================
